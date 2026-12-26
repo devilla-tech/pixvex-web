@@ -1,2 +1,4 @@
-# pixvex-web
-PIXVEX | Herramienta web gratuita para convertir, comprimir, redimensionar y editar imágenes. Compatible con PWA, funcionamiento offline y procesamiento local.
+# PIXVEX 1.0 Web
+Desarrollado por Francisco Villa. Herramientas locales de imágenes, PWA.
+Todos los archivos están en la raíz. Sube todos juntos a un repositorio independiente, sin modificar nombres. GitHub Pages: main / (root); Vercel: Other, raíz ./, sin build. Abre por HTTPS. Para pruebas locales usa Live Server o python -m http.server 8000 y abre http://localhost:8000. No se necesita Node.js.
+Funciones: convertir PNG/JPEG/WebP/BMP; comprimir JPEG/WebP; ajustar dimensiones; recortar por porcentajes; rotar/voltear; fondo sólido transparente con tolerancia y opción de bordes; ICO PNG embebido 16–256 px. Lotes de hasta 16 imágenes y ZIP (fflate, MIT; licencia incluida). Los GIF animados se convierten a una imagen estática. Formatos de entrada dependen del navegador. Las conversiones pueden perder metadatos y el formato JPEG pierde transparencia (fondo blanco). No hay extracción inteligente por IA. Los archivos no se suben ni guardan en el caché. El modo offline necesita una primera carga completa y depende del almacenamiento del navegador. La instalación PWA depende del dispositivo: menú Instalar/Añadir a pantalla de inicio.
